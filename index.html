@@ -343,13 +343,22 @@
     }
     .hero-badge {
       display: inline-block;
+      max-width: 100%;
       padding: 5px 11px;
       border-radius: 999px;
       background: rgba(255, 255, 255, 0.14);
       border: 1px solid rgba(255, 255, 255, 0.22);
       font-size: 12px;
+      line-height: 1.45;
       font-weight: 600;
+      word-break: keep-all;
       margin-bottom: 14px;
+    }
+    @media (max-width: 359px) {
+      .hero-badge {
+        font-size: 11px;
+        padding: 5px 9px;
+      }
     }
     .hero h1 {
       margin: 0 0 12px;
@@ -563,7 +572,7 @@
     </header>
 
     <section class="hero">
-      <span class="hero-badge">2010년부터 금호동 · 중개사고 0건</span>
+      <span class="hero-badge">달라진 금호동, 2010년부터 변함없이 곁에서</span>
       <h1>성동구 금호동 아파트 매매·전세·월세<br />파크힐공인중개사사무소</h1>
       <p class="hero-lead">
         신금호파크자이 아파트 단지내 상가 21호에 위치한 파크힐공인중개사사무소입니다. 신금호파크자이와 e편한세상 금호파크힐스, 래미안하이리버, 금호센트럴자이 등 성동구 금호동 및 인근 아파트의 매매·전세·월세를 중개합니다. 희망 단지, 예산, 입주 시기에 맞춰 매물과 시세를 비교해 드립니다.
