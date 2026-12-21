@@ -432,6 +432,9 @@
       word-break: keep-all;
       overflow-wrap: anywhere;
     }
+    .stat-label .nowrap {
+      white-space: nowrap;
+    }
     @media (max-width: 399px) {
       .stat-num {
         font-size: 17px;
@@ -613,7 +616,7 @@
       </div>
       <div class="stat-card">
         <div class="stat-num">안심 중개</div>
-        <div class="stat-label">계약부터 잔금·사후관리</div>
+        <div class="stat-label">계약부터 <span class="nowrap">잔금·사후관리</span></div>
       </div>
       <div class="stat-card">
         <div class="stat-num">상가 21호</div>
